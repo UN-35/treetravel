@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-i18n="meta.title">Travel, You Are Not a Tree | Private Driver & Excursions in Marrakech</title>
+  <meta name="description" data-i18n-content="meta.desc" content="Private driver in Marrakech, airport transfers, day trips and tailor-made journeys across Morocco. Book in seconds on WhatsApp." />
+  <meta name="theme-color" content="#F6F1EA" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0D1220" media="(prefers-color-scheme: dark)" />
+  <meta property="og:title" content="Travel, You Are Not a Tree — Marrakech" />
+  <meta property="og:description" content="Private driver, Morocco excursions, discovery & travel. Book on WhatsApp." />
+  <meta property="og:image" content="assets/img/banner.jpg" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <!-- Apply saved theme before paint (avoids flash) -->
+  <script>
+    (function () {
+      try {
+        var q = new URLSearchParams(location.search).get('theme');
+        var t = (q === 'light' || q === 'dark') ? q : localStorage.getItem('tynt-theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ Reusable SVG symbols ============ -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <!-- Koutoubia minaret, line-art, drawn in the brand's style -->
+      <symbol id="minaret" viewBox="0 0 400 620">
+        <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <!-- finial -->
+          <path class="ln" d="M200 30 V96" />
+          <circle class="ln" cx="200" cy="46" r="4" />
+          <circle class="ln" cx="200" cy="60" r="6" />
+          <circle class="ln" cx="200" cy="78" r="8" />
+          <!-- dome -->
+          <path class="ln" d="M166 134 Q168 98 200 96 Q232 98 234 134" />
+          <path class="ln" d="M183 134 Q184 104 200 96 Q216 104 217 134 M200 96 V134" />
+          <!-- lantern crenellation + body -->
+          <path class="ln" d="M158 146 v-8 h7 v8 h6 v-8 h7 v8 h6 v-8 h7 v8 h6 v-8 h7 v8 h6 v-8 h7 v8 h6 v-8 h7 v8 h6 v-8 h7 v8 h6 v-8 h4 v8" />
+          <path class="ln" d="M156 146 H244 V154 H156 Z" />
+          <path class="ln" d="M162 154 V226 M238 154 V226" />
+          <path class="ln" d="M170 164 H230 V186 H170 Z M170 175 l7.5 -11 l7.5 11 l7.5 -11 l7.5 11 l7.5 -11 l7.5 11 l7.5 -11 l7.5 11" />
+          <path class="ln" d="M180 220 V202 Q180 194 186 192 Q192 194 192 202 V220 M208 220 V202 Q208 194 214 192 Q220 194 220 202 V220" />
+          <!-- main crenellation -->
+          <path class="ln" d="M112 236 v-10 h8 v10 h6 v-10 h8 v10 h6 v-10 h8 v10 h6 v-10 h8 v10 h6 v-10 h8 v10 h6 v-10 h8 v10 h6 v-10 h8 v10 h6 v-10 h8 v10 h6 v-10 h8 v10 h6 v-10 h8 v10 h6 v-10 h8 v10 h6 v-10 h8 v10 h6 v-10 h8 v10 h6 v-10 h8 v10 h4" />
+          <path class="ln" d="M110 236 H290 V246 H110 Z" />
+          <!-- tower shaft -->
+          <path class="ln" d="M116 246 V600 M284 246 V600" />
+          <!-- upper lattice band -->
+          <path class="ln" d="M128 258 H272 V322 H128 Z" />
+          <path class="ln" d="M128 278 l12 -14 l12 14 l12 -14 l12 14 l12 -14 l12 14 l12 -14 l12 14 l12 -14 l12 14 l12 -14 l12 14" />
+          <path class="ln" d="M142 318 V298 Q142 288 149 286 Q156 288 156 298 V318 M172 318 V298 Q172 288 179 286 Q186 288 186 298 V318 M214 318 V298 Q214 288 221 286 Q228 288 228 298 V318 M244 318 V298 Q244 288 251 286 Q258 288 258 298 V318" />
+          <path class="ln" d="M116 334 H284 M116 340 H284" />
+          <!-- middle: polylobed arch panel -->
+          <path class="ln" d="M150 356 H250 V470 H150 Z" />
+          <path class="ln" d="M164 470 V420 C164 408 170 404 172 398 C170 390 178 384 184 386 C186 378 194 374 200 376 C206 374 214 378 216 386 C222 384 230 390 228 398 C230 404 236 408 236 420 V470" />
+          <path class="ln" d="M182 466 V430 Q182 420 191 418 Q200 420 200 430 V466 M200 430 Q200 420 209 418 Q218 420 218 430 V466" />
+          <circle class="ln" cx="200" cy="364" r="3" />
+          <!-- lower panel -->
+          <path class="ln" d="M150 488 H250" />
+          <!-- horseshoe door -->
+          <path class="ln" d="M176 600 V548 A24 24 0 1 1 224 548 V600" />
+          <path class="ln" d="M184 600 V552 A16 16 0 1 1 216 552 V600" />
+          <!-- side walls -->
+          <path class="ln" d="M116 488 H30 V600 M284 488 H370 V600" />
+          <path class="ln" d="M30 480 h10 v8 M60 480 h10 v8 M90 480 h10 v8 M300 480 h10 v8 M330 480 h10 v8 M360 480 h10 v8" />
+          <path class="ln" d="M58 600 V556 Q58 538 72 534 Q86 538 86 556 V600 M314 600 V556 Q314 538 328 534 Q342 538 342 556 V600" />
+          <!-- ground -->
+          <path class="ln" d="M4 600 H396" />
+        </g>
+      </symbol>
+
+      <!-- 8-pointed zellige star from the logo -->
+      <symbol id="star8" viewBox="0 0 40 40">
+        <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
+          <rect x="9" y="9" width="22" height="22" />
+          <rect x="9" y="9" width="22" height="22" transform="rotate(45 20 20)" />
+          <circle cx="20" cy="20" r="4.5" />
+        </g>
+      </symbol>
+
+      <symbol id="plane" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
+      </symbol>
+
+      <symbol id="wa" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5.1 5.24-1.37A9.9 9.9 0 1 0 12.04 2zm0 18.1c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.1.82.83-3.03-.2-.31a8.2 8.2 0 1 1 7.02 3.86zm4.5-6.13c-.25-.12-1.47-.72-1.7-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.97-.15.17-.29.19-.54.06-.25-.12-1.04-.38-1.99-1.23-.73-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.66.31c-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.57c.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.47-.07 1.47-.6 1.68-1.18.2-.58.2-1.08.14-1.18-.06-.1-.22-.17-.47-.29z"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- ============ Header ============ -->
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a href="#top" class="brand" aria-label="Travel, you are not a tree — home">
+        <span class="brand-mark"><svg><use href="#minaret"/></svg></span>
+        <span class="brand-text">
+          <span class="brand-name">Travel</span>
+          <span class="brand-sub">you are not a tree</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#excursions" data-i18n="nav.excursions">Excursions</a>
+        <a href="#transfers" data-i18n="nav.transfers">Transfers</a>
+        <a href="#how" data-i18n="nav.how">How it works</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="#book" class="nav-cta" data-i18n="nav.book">Book now</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang" id="lang">
+          <button class="lang-btn" id="langBtn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Language">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></g></svg>
+            <span id="langCurrent">EN</span>
+          </button>
+          <ul class="lang-menu" id="langMenu" role="listbox" aria-label="Language">
+            <li><button type="button" role="option" data-lang="en"><b>EN</b> English</button></li>
+            <li><button type="button" role="option" data-lang="fr"><b>FR</b> Français</button></li>
+            <li><button type="button" role="option" data-lang="es"><b>ES</b> Español</button></li>
+            <li><button type="button" role="option" data-lang="nl"><b>DU</b> Nederlands</button></li>
+          </ul>
+        </div>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></g></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ Hero ============ -->
+    <section class="hero">
+      <div class="hero-pattern" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal" data-i18n="hero.eyebrow">Private driver · Marrakech · Morocco</p>
+          <h1 class="hero-title reveal">
+            <span>Travel,</span>
+            <em>you are not</em>
+            <span>a tree.</span>
+          </h1>
+          <p class="hero-kicker reveal" data-i18n="hero.kicker">Explore <i>·</i> Discover <i>·</i> Journey</p>
+          <p class="hero-lede reveal" data-i18n="hero.lede">
+            Your private driver in Marrakech and your companion across Morocco —
+            from the airport to the Atlas, from the Agafay dunes to the blue walls of Essaouira.
+          </p>
+          <div class="hero-ctas reveal">
+            <a class="btn btn-wa" data-wa="wa.book" href="https://wa.me/212679162457" target="_blank" rel="noopener">
+              <svg><use href="#wa"/></svg> <span data-i18n="hero.cta1">Book on WhatsApp</span>
+            </a>
+            <a class="btn btn-ghost" href="#excursions"><span data-i18n="hero.cta2">See the journeys</span> <span aria-hidden="true">→</span></a>
+          </div>
+          <ul class="hero-badges reveal">
+            <li><strong>24/7</strong><span data-i18n="hero.b1">airport pickups</span></li>
+            <li><strong data-i18n="hero.b2t">Fixed</strong><span data-i18n="hero.b2">prices, no surprises</span></li>
+            <li><strong>FR · EN · AR</strong><span data-i18n="hero.b3">speaking drivers</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="sun"></div>
+          <svg class="hero-minaret draw"><use href="#minaret"/></svg>
+          <svg class="flight" viewBox="0 0 600 600" preserveAspectRatio="xMidYMid slice">
+            <path id="flightPath" class="flight-path" d="M60 420 C 140 300, 120 220, 220 230 C 300 238, 280 330, 230 320 C 180 310, 220 180, 330 140 C 420 105, 500 70, 590 20" />
+            <g class="flight-plane">
+              <use href="#plane" x="-13" y="-13" width="26" height="26" transform="rotate(90)" />
+              <animateMotion dur="9s" repeatCount="indefinite" rotate="auto" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.45 0 0.35 1">
+                <mpath href="#flightPath" />
+              </animateMotion>
+            </g>
+          </svg>
+          <div class="hero-stamp">
+            <svg viewBox="0 0 120 120">
+              <defs><path id="circ" d="M60 60 m-46 0 a46 46 0 1 1 92 0 a46 46 0 1 1 -92 0" /></defs>
+              <text><textPath href="#circ" data-i18n="hero.stamp">MARRAKECH · PRIVATE DRIVER · MOROCCO · </textPath></text>
+            </svg>
+            <svg class="stamp-star"><use href="#star8"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Marrakech</span><svg><use href="#star8"/></svg>
+          <span>Agafay</span><svg><use href="#star8"/></svg>
+          <span>Ourika</span><svg><use href="#star8"/></svg>
+          <span>Essaouira</span><svg><use href="#star8"/></svg>
+          <span>Aït Ben Haddou</span><svg><use href="#star8"/></svg>
+          <span>Ouzoud</span><svg><use href="#star8"/></svg>
+          <span>Merzouga</span><svg><use href="#star8"/></svg>
+          <span>Imlil &amp; Toubkal</span><svg><use href="#star8"/></svg>
+          <span>Casablanca</span><svg><use href="#star8"/></svg>
+          <span>Fès</span><svg><use href="#star8"/></svg>
+          <span>Marrakech</span><svg><use href="#star8"/></svg>
+          <span>Agafay</span><svg><use href="#star8"/></svg>
+          <span>Ourika</span><svg><use href="#star8"/></svg>
+          <span>Essaouira</span><svg><use href="#star8"/></svg>
+          <span>Aït Ben Haddou</span><svg><use href="#star8"/></svg>
+          <span>Ouzoud</span><svg><use href="#star8"/></svg>
+          <span>Merzouga</span><svg><use href="#star8"/></svg>
+          <span>Imlil &amp; Toubkal</span><svg><use href="#star8"/></svg>
+          <span>Casablanca</span><svg><use href="#star8"/></svg>
+          <span>Fès</span><svg><use href="#star8"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Services ============ -->
+    <section class="section" id="services">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow" data-i18n="svc.eyebrow">What we do</p>
+          <h2 data-i18n="svc.title">Three ways to <em>move</em> through Morocco</h2>
+          <p class="section-lede" data-i18n="svc.lede">One trusted team, one WhatsApp conversation, and a clean, air-conditioned car waiting for you.</p>
+        </header>
+
+        <div class="services">
+          <article class="service reveal">
+            <span class="service-num">01</span>
+            <div class="service-icon">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 30v-6l5-9a3 3 0 0 1 2.6-1.5h20.8A3 3 0 0 1 37 15l5 9v6a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/><path d="M6 24h36M12 14l-3 10M36 14l3 10"/><circle cx="14" cy="32" r="4"/><circle cx="34" cy="32" r="4"/><path d="M20 19h8"/></g></svg>
+            </div>
+            <h3 data-i18n="s1.title">Private Driver <span>Marrakech</span></h3>
+            <p data-i18n="s1.p">Airport pickups at Menara (RAK), hotel &amp; riad transfers, nights out, appointments, or a driver for the whole day. Meet &amp; greet with your name on a sign.</p>
+            <ul class="ticks">
+              <li data-i18n="s1.t1">24/7, including late flights</li>
+              <li data-i18n="s1.t2">Flight tracking — we wait if you're delayed</li>
+              <li data-i18n="s1.t3">Child seats on request</li>
+            </ul>
+            <a class="link-arrow" href="#transfers"><span data-i18n="s1.link">Transfers &amp; routes</span> <span>→</span></a>
+          </article>
+
+          <article class="service service--feature reveal">
+            <span class="service-num">02</span>
+            <div class="service-icon">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 38l12-18 8 10 6-7 14 15z"/><path d="M16 20l3 4M30 23l4 5"/><circle cx="36" cy="11" r="4"/></g></svg>
+            </div>
+            <h3 data-i18n="s2.title">Morocco <span>Excursions</span></h3>
+            <p data-i18n="s2.p">Day trips from Marrakech to the Atlas, the desert and the ocean — Agafay, Ourika, Ouzoud, Essaouira, Aït Ben Haddou — at your own rhythm, with stops wherever you like.</p>
+            <ul class="ticks">
+              <li data-i18n="s2.t1">Hotel pickup &amp; drop-off</li>
+              <li data-i18n="s2.t2">Flexible stops for photos &amp; lunch</li>
+              <li data-i18n="s2.t3">Local guides when you want one</li>
+            </ul>
+            <a class="link-arrow" href="#excursions"><span data-i18n="s2.link">Browse excursions</span> <span>→</span></a>
+          </article>
+
+          <article class="service reveal">
+            <span class="service-num">03</span>
+            <div class="service-icon">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="18"/><path d="M30.5 17.5l-4.2 8.8-8.8 4.2 4.2-8.8z"/><path d="M24 6v3M24 39v3M6 24h3M39 24h3"/></g></svg>
+            </div>
+            <h3 data-i18n="s3.title">Discovery <span>&amp; Travel</span></h3>
+            <p data-i18n="s3.p">Multi-day, tailor-made journeys: imperial cities, Sahara nights in Merzouga, kasbah roads and the blue city. You dream it, we design the route.</p>
+            <ul class="ticks">
+              <li data-i18n="s3.t1">Itinerary built around you</li>
+              <li data-i18n="s3.t2">Riads, camps &amp; activities arranged</li>
+              <li data-i18n="s3.t3">Same driver for the whole trip</li>
+            </ul>
+            <a class="link-arrow" href="#book" data-preset-service="multi"><span data-i18n="s3.link">Plan my journey</span> <span>→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Excursions ============ -->
+    <section class="section section--tint" id="excursions">
+      <div class="wrap">
+        <header class="section-head section-head--row reveal">
+          <div>
+            <p class="eyebrow" data-i18n="exc.eyebrow">Journeys from Marrakech</p>
+            <h2 data-i18n="exc.title">Pick a horizon, <em>we'll drive.</em></h2>
+          </div>
+          <div class="filters" role="tablist" aria-label="Filter excursions">
+            <button class="chip is-active" data-filter="all" role="tab" aria-selected="true" data-i18n="exc.all">All</button>
+            <button class="chip" data-filter="day" role="tab" aria-selected="false" data-i18n="exc.day">Day trips</button>
+            <button class="chip" data-filter="multi" role="tab" aria-selected="false" data-i18n="exc.multi">Multi-day</button>
+          </div>
+        </header>
+
+        <div class="trips">
+          <!-- Each card shows a photo if you drop one at assets/img/<name>.jpg, otherwise a painted gradient -->
+          <article class="trip reveal" data-kind="day" style="--img:url('assets/img/agafay.jpg'); --g1:#E7A35E; --g2:#9C3D22;">
+            <div class="trip-media"><span class="trip-tag" data-i18n="t1.tag">Full or half day</span><svg class="trip-motif" viewBox="0 0 200 80" aria-hidden="true"><path d="M0 70 Q40 30 80 55 T160 45 T200 60 V80 H0Z" fill="currentColor" opacity=".25"/><path d="M0 76 Q60 45 110 66 T200 68 V80 H0Z" fill="currentColor" opacity=".35"/></svg></div>
+            <div class="trip-body">
+              <h3 data-i18n="t1.name">Agafay Desert</h3>
+              <p class="trip-meta" data-i18n="t1.meta">40 min · stone desert · sunset</p>
+              <p data-i18n="t1.p">Rocky dunes with the Atlas on the horizon. Camel ride, quad, dinner under the stars — your choice.</p>
+              <button class="trip-book" data-trip><span data-i18n="trip.book">Book this trip</span> <svg><use href="#wa"/></svg></button>
+            </div>
+          </article>
+
+          <article class="trip reveal" data-kind="day" style="--img:url('assets/img/ourika.jpg'); --g1:#6FA77F; --g2:#1F4D3E;">
+            <div class="trip-media"><span class="trip-tag" data-i18n="tag.day">Day trip</span><svg class="trip-motif" viewBox="0 0 200 80" aria-hidden="true"><path d="M0 80 L50 25 L80 50 L120 10 L200 80Z" fill="currentColor" opacity=".25"/><path d="M0 80 L70 45 L110 65 L150 35 L200 80Z" fill="currentColor" opacity=".35"/></svg></div>
+            <div class="trip-body">
+              <h3 data-i18n="t2.name">Ourika Valley</h3>
+              <p class="trip-meta" data-i18n="t2.meta">1 h · Atlas · Berber villages</p>
+              <p data-i18n="t2.p">River-side cafés, the Setti Fatma waterfalls and tea in a Berber home, an hour from the Medina.</p>
+              <button class="trip-book" data-trip><span data-i18n="trip.book">Book this trip</span> <svg><use href="#wa"/></svg></button>
+            </div>
+          </article>
+
+          <article class="trip reveal" data-kind="day" style="--img:url('assets/img/essaouira.jpg'); --g1:#6CA7C9; --g2:#1D4565;">
+            <div class="trip-media"><span class="trip-tag" data-i18n="tag.day">Day trip</span><svg class="trip-motif" viewBox="0 0 200 80" aria-hidden="true"><path d="M0 50 Q25 40 50 50 T100 50 T150 50 T200 50 V80 H0Z" fill="currentColor" opacity=".25"/><path d="M0 62 Q25 54 50 62 T100 62 T150 62 T200 62 V80 H0Z" fill="currentColor" opacity=".35"/></svg></div>
+            <div class="trip-body">
+              <h3>Essaouira</h3>
+              <p class="trip-meta" data-i18n="t3.meta">2 h 45 · ocean · ramparts</p>
+              <p data-i18n="t3.p">Blue boats, sea breeze and grilled fish on the port. Argan cooperative stop on the way.</p>
+              <button class="trip-book" data-trip><span data-i18n="trip.book">Book this trip</span> <svg><use href="#wa"/></svg></button>
+            </div>
+          </article>
+
+          <article class="trip reveal" data-kind="day" style="--img:url('assets/img/ouzoud.jpg'); --g1:#5DB3A6; --g2:#1A4F55;">
+            <div class="trip-media"><span class="trip-tag" data-i18n="tag.day">Day trip</span><svg class="trip-motif" viewBox="0 0 200 80" aria-hidden="true"><path d="M90 0 V80 M100 0 V80 M110 0 V80" stroke="currentColor" stroke-width="5" opacity=".3"/><path d="M0 80 Q100 40 200 80Z" fill="currentColor" opacity=".35"/></svg></div>
+            <div class="trip-body">
+              <h3 data-i18n="t4.name">Ouzoud Falls</h3>
+              <p class="trip-meta" data-i18n="t4.meta">2 h 30 · waterfalls · monkeys</p>
+              <p data-i18n="t4.p">Morocco's highest waterfalls, rainbow mist, Barbary macaques and a boat ride to the basin.</p>
+              <button class="trip-book" data-trip><span data-i18n="trip.book">Book this trip</span> <svg><use href="#wa"/></svg></button>
+            </div>
+          </article>
+
+          <article class="trip reveal" data-kind="day" style="--img:url('assets/img/ait-ben-haddou.jpg'); --g1:#D88A5A; --g2:#7A2E1E;">
+            <div class="trip-media"><span class="trip-tag" data-i18n="tag.day">Day trip</span><svg class="trip-motif" viewBox="0 0 200 80" aria-hidden="true"><path d="M20 80 V40 h10 v-6 h6 v6 h14 v-14 h8 v14 h10 V30 h6 v-6 h6 v6 h6 v50 M110 80 V48 h12 v-8 h8 v8 h14 v32" fill="none" stroke="currentColor" stroke-width="3" opacity=".4"/></svg></div>
+            <div class="trip-body">
+              <h3>Aït Ben Haddou &amp; Ouarzazate</h3>
+              <p class="trip-meta" data-i18n="t5.meta">4 h · Tizi n'Tichka · UNESCO</p>
+              <p data-i18n="t5.p">Cross the High Atlas to the most cinematic kasbah in Africa, then the film studios of Ouarzazate.</p>
+              <button class="trip-book" data-trip><span data-i18n="trip.book">Book this trip</span> <svg><use href="#wa"/></svg></button>
+            </div>
+          </article>
+
+          <article class="trip reveal" data-kind="day" style="--img:url('assets/img/imlil.jpg'); --g1:#8C9BB8; --g2:#2B3552;">
+            <div class="trip-media"><span class="trip-tag" data-i18n="tag.day">Day trip</span><svg class="trip-motif" viewBox="0 0 200 80" aria-hidden="true"><path d="M0 80 L60 15 L85 40 L120 5 L200 80Z" fill="currentColor" opacity=".3"/><path d="M50 26 L60 15 L70 26 M112 14 L120 5 L128 14" stroke="#fff" stroke-width="3" fill="none" opacity=".7"/></svg></div>
+            <div class="trip-body">
+              <h3 data-i18n="t6.name">Imlil &amp; Atlas Mountains</h3>
+              <p class="trip-meta" data-i18n="t6.meta">1 h 30 · hiking · Toubkal views</p>
+              <p data-i18n="t6.p">Walnut groves, mule trails and terraced villages at the foot of North Africa's highest peak.</p>
+              <button class="trip-book" data-trip><span data-i18n="trip.book">Book this trip</span> <svg><use href="#wa"/></svg></button>
+            </div>
+          </article>
+
+          <article class="trip reveal" data-kind="multi" style="--img:url('assets/img/merzouga.jpg'); --g1:#F0A04B; --g2:#A3361F;">
+            <div class="trip-media"><span class="trip-tag" data-i18n="t7.tag">3 days · 2 nights</span><svg class="trip-motif" viewBox="0 0 200 80" aria-hidden="true"><circle cx="150" cy="28" r="14" fill="currentColor" opacity=".35"/><path d="M0 80 Q50 30 100 60 Q150 25 200 55 V80Z" fill="currentColor" opacity=".3"/></svg></div>
+            <div class="trip-body">
+              <h3 data-i18n="t7.name">Merzouga Sahara</h3>
+              <p class="trip-meta" data-i18n="t7.meta">Dadès gorges · Erg Chebbi · camp</p>
+              <p data-i18n="t7.p">The real Sahara: golden dunes, a camel trek at sunset and a night in a desert camp.</p>
+              <button class="trip-book" data-trip><span data-i18n="trip.book">Book this trip</span> <svg><use href="#wa"/></svg></button>
+            </div>
+          </article>
+
+          <article class="trip reveal" data-kind="multi" style="--img:url('assets/img/imperial.jpg'); --g1:#C2565E; --g2:#3B1D3A;">
+            <div class="trip-media"><span class="trip-tag" data-i18n="t8.tag">Tailor-made · 5+ days</span><svg class="trip-motif" viewBox="0 0 200 80" aria-hidden="true"><path d="M30 80 V44 Q30 26 48 22 Q66 26 66 44 V80 M84 80 V36 Q84 14 104 10 Q124 14 124 36 V80 M142 80 V44 Q142 26 160 22 Q178 26 178 44 V80" fill="none" stroke="currentColor" stroke-width="3" opacity=".4"/></svg></div>
+            <div class="trip-body">
+              <h3 data-i18n="t8.name">Imperial Cities &amp; Chefchaouen</h3>
+              <p class="trip-meta" data-i18n="t8.meta">Fès · Meknès · Rabat · blue city</p>
+              <p data-i18n="t8.p">Medinas, palaces and the blue alleys of the Rif — a grand loop built around your dates.</p>
+              <button class="trip-book" data-trip><span data-i18n="trip.book">Book this trip</span> <svg><use href="#wa"/></svg></button>
+            </div>
+          </article>
+        </div>
+        <p class="note reveal" data-i18n="exc.note">Don't see your dream route? <a href="#book" data-preset-service="multi">Tell us where you want to go</a> — every trip is private and can be adapted.</p>
+      </div>
+    </section>
+
+    <!-- ============ Transfers ============ -->
+    <section class="section" id="transfers">
+      <div class="wrap transfers-grid">
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="tr.eyebrow">Transfers</p>
+          <h2 data-i18n="tr.title">Door to door, <em>city to city.</em></h2>
+          <p class="section-lede" data-i18n="tr.lede">Fixed price agreed on WhatsApp before you travel. Recent, air-conditioned sedans, SUVs and minivans for families and groups.</p>
+
+          <div class="fleet">
+            <div class="fleet-item"><strong data-i18n="fl.sedan">Sedan</strong><span data-i18n="fl.sedan.p">1–3 guests</span></div>
+            <div class="fleet-item"><strong>SUV</strong><span data-i18n="fl.suv.p">1–4 guests</span></div>
+            <div class="fleet-item"><strong data-i18n="fl.van">Minivan</strong><span data-i18n="fl.van.p">up to 7 guests</span></div>
+            <div class="fleet-item"><strong data-i18n="fl.bus">Minibus</strong><span data-i18n="fl.bus.p">8–17 guests</span></div>
+          </div>
+        </div>
+
+        <ul class="routes reveal" aria-label="Popular routes">
+          <li><button data-route="airport"><span class="r-from" data-i18n="rt.airport">RAK Airport</span><span class="r-line"></span><span class="r-to" data-i18n="rt.riad">Your riad</span><span class="r-time">20 min</span></button></li>
+          <li><button data-route><span class="r-from">Marrakech</span><span class="r-line"></span><span class="r-to">Essaouira</span><span class="r-time">2 h 45</span></button></li>
+          <li><button data-route><span class="r-from">Marrakech</span><span class="r-line"></span><span class="r-to">Casablanca</span><span class="r-time">2 h 45</span></button></li>
+          <li><button data-route><span class="r-from">Marrakech</span><span class="r-line"></span><span class="r-to">Agadir</span><span class="r-time">3 h</span></button></li>
+          <li><button data-route><span class="r-from">Marrakech</span><span class="r-line"></span><span class="r-to">Ouarzazate</span><span class="r-time">4 h</span></button></li>
+          <li><button data-route><span class="r-from">Marrakech</span><span class="r-line"></span><span class="r-to">Fès</span><span class="r-time">7 h</span></button></li>
+          <li><button data-route><span class="r-from">Marrakech</span><span class="r-line"></span><span class="r-to">Merzouga</span><span class="r-time">9 h</span></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ Why / Postcard ============ -->
+    <section class="section section--ink">
+      <div class="wrap why-grid">
+        <figure class="postcard reveal">
+          <img src="assets/img/banner.jpg" alt="Travel, you are not a tree — Explore, Discover, Journey" loading="lazy" width="1600" height="800" />
+          <figcaption>
+            <span data-i18n="why.card">Greetings from Marrakech</span>
+            <svg><use href="#star8"/></svg>
+          </figcaption>
+        </figure>
+        <div class="why reveal">
+          <p class="eyebrow" data-i18n="why.eyebrow">Why travel with us</p>
+          <h2 data-i18n="why.title">Roots are for trees. <em>You have roads.</em></h2>
+          <div class="why-list">
+            <div><h4 data-i18n="w1.h">Local, for real</h4><p data-i18n="w1.p">Born and raised in Marrakech. We know the shortcuts, the quiet viewpoints and the best tagine stop on the Tichka pass.</p></div>
+            <div><h4 data-i18n="w2.h">Clear prices</h4><p data-i18n="w2.p">Your price is fixed in the WhatsApp chat before departure. No meter, no haggling, no hidden extras.</p></div>
+            <div><h4 data-i18n="w3.h">Always reachable</h4><p data-i18n="w3.p">One number, before, during and after your trip. Real humans answering, day and night.</p></div>
+            <div><h4 data-i18n="w4.h">Comfort first</h4><p data-i18n="w4.p">Clean, recent, air-conditioned vehicles, water on board and drivers who drive gently.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ How it works ============ -->
+    <section class="section" id="how">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow" data-i18n="how.eyebrow">How it works</p>
+          <h2 data-i18n="how.title">Booked in <em>three messages.</em></h2>
+        </header>
+        <ol class="steps">
+          <li class="reveal"><span class="step-n">1</span><h3 data-i18n="st1.h">Tell us your plan</h3><p data-i18n="st1.p">Fill the little form below or just message us: where, when, how many.</p></li>
+          <li class="reveal"><span class="step-n">2</span><h3 data-i18n="st2.h">Get your fixed price</h3><p data-i18n="st2.p">We reply on WhatsApp with a clear quote and the vehicle we'll send.</p></li>
+          <li class="reveal"><span class="step-n">3</span><h3 data-i18n="st3.h">Meet your driver</h3><p data-i18n="st3.p">Driver details the day before. Pay cash or card on the day — that's it.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ Booking ============ -->
+    <section class="section section--tint" id="book">
+      <div class="wrap book-grid">
+        <div class="book-intro reveal">
+          <p class="eyebrow" data-i18n="book.eyebrow">Reservation</p>
+          <h2 data-i18n="book.title">Write your trip, <em>we'll answer on WhatsApp.</em></h2>
+          <p class="section-lede" data-i18n="book.lede">No account, no email, no payment online. The form simply prepares a WhatsApp message for you — tap send and we'll confirm within minutes.</p>
+          <a class="phone-big" href="tel:+212679162457">+212 679 162 457</a>
+          <div class="book-alt">
+            <a class="btn btn-wa" data-wa="wa.question" href="https://wa.me/212679162457" target="_blank" rel="noopener"><svg><use href="#wa"/></svg> <span data-i18n="book.chat">Just chat with us</span></a>
+            <a class="btn btn-ghost" href="tel:+212679162457" data-i18n="book.call">Call us</a>
+          </div>
+        </div>
+
+        <form class="book-form reveal" id="bookForm" novalidate>
+          <div class="field field--full">
+            <label for="f-service" data-i18n="f.service">Service</label>
+            <select id="f-service" name="service" required>
+              <option value="airport" data-i18n="opt.airport">Private driver – airport transfer</option>
+              <option value="city" data-i18n="opt.city">Private driver – city transfer / hourly</option>
+              <option value="intercity" data-i18n="opt.intercity">Intercity transfer</option>
+              <option value="excursion" data-i18n="opt.excursion">Excursion / day trip</option>
+              <option value="multi" data-i18n="opt.multi">Discovery &amp; Travel (multi-day trip)</option>
+            </select>
+          </div>
+          <div class="field field--full">
+            <label for="f-trip" data-i18n="f.trip">Trip / route</label>
+            <input id="f-trip" name="trip" type="text" data-i18n-ph="ph.trip" placeholder="e.g. RAK Airport → Riad in the Medina, or Agafay Desert" required />
+          </div>
+          <div class="field">
+            <label for="f-date" data-i18n="f.date">Date</label>
+            <input id="f-date" name="date" type="date" required />
+          </div>
+          <div class="field">
+            <label for="f-time" data-i18n="f.time">Time</label>
+            <input id="f-time" name="time" type="time" />
+          </div>
+          <div class="field">
+            <label for="f-pax" data-i18n="f.pax">Passengers</label>
+            <div class="stepper">
+              <button type="button" data-step="-1" aria-label="−1">−</button>
+              <input id="f-pax" name="pax" type="number" min="1" max="50" value="2" inputmode="numeric" />
+              <button type="button" data-step="1" aria-label="+1">+</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-flight" data-i18n="f.flight">Flight no. <small>(optional)</small></label>
+            <input id="f-flight" name="flight" type="text" data-i18n-ph="ph.flight" placeholder="e.g. AT 800" />
+          </div>
+          <div class="field field--full">
+            <label for="f-name" data-i18n="f.name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" data-i18n-ph="ph.name" placeholder="First & last name" required />
+          </div>
+          <div class="field field--full">
+            <label for="f-notes" data-i18n="f.notes">Anything else? <small>(optional)</small></label>
+            <textarea id="f-notes" name="notes" rows="3" data-i18n-ph="ph.notes" placeholder="Luggage, child seat, hotel name, stops you'd like…"></textarea>
+          </div>
+          <div class="field field--full">
+            <div class="preview" aria-live="polite">
+              <span class="preview-label"><svg><use href="#wa"/></svg> <span data-i18n="f.preview">Your message</span></span>
+              <pre id="waPreview"></pre>
+            </div>
+          </div>
+          <button class="btn btn-wa btn-block" type="submit"><svg><use href="#wa"/></svg> <span data-i18n="f.send">Send on WhatsApp</span></button>
+          <p class="form-error" id="formError" role="alert" hidden data-i18n="f.error">Please add a trip, a date and your name.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="wrap faq-grid">
+        <header class="section-head reveal">
+          <p class="eyebrow" data-i18n="faq.eyebrow">Good to know</p>
+          <h2 data-i18n="faq.title">Questions, <em>answered.</em></h2>
+          <p class="section-lede" data-i18n="faq.lede">Anything else? Ask us on WhatsApp — we usually reply within minutes.</p>
+        </header>
+        <div class="faq reveal">
+          <details><summary data-i18n="q1">How do I book and how fast do you reply?</summary><p data-i18n="a1">Everything happens on WhatsApp. Send us your trip (the form above writes the message for you) and we confirm with a fixed price, usually within minutes.</p></details>
+          <details><summary data-i18n="q2">Are prices fixed?</summary><p data-i18n="a2">Yes. The price agreed in the chat is the price you pay — it depends on the route, the vehicle and the number of passengers. No meter, no hidden extras.</p></details>
+          <details><summary data-i18n="q3">What if my flight is late?</summary><p data-i18n="a3">Send us your flight number and we track it. Your driver waits for you in the arrivals hall with a sign showing your name, even at night.</p></details>
+          <details><summary data-i18n="q4">How do I pay?</summary><p data-i18n="a4">Cash (MAD or EUR) or card, directly on the day. For multi-day trips we may ask for a small deposit to secure riads and camps.</p></details>
+          <details><summary data-i18n="q5">Which languages do your drivers speak?</summary><p data-i18n="a5">Arabic, French and English. Tell us if you need another language and we'll do our best.</p></details>
+          <details><summary data-i18n="q6">Can I change the itinerary during an excursion?</summary><p data-i18n="a6">Of course — it's a private trip. Want a longer lunch, an extra photo stop or to skip something? Just tell your driver.</p></details>
+          <details><summary data-i18n="q7">Do you have child seats and space for luggage?</summary><p data-i18n="a7">Yes, child and booster seats are free on request. Tell us your luggage count and we'll send the right vehicle.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Final CTA ============ -->
+    <section class="cta-band">
+      <div class="wrap cta-inner reveal">
+        <svg class="cta-minaret" aria-hidden="true"><use href="#minaret"/></svg>
+        <div>
+          <h2 data-i18n="cta.title">The road is waiting. <em>Are you?</em></h2>
+          <p data-i18n="cta.p">Message us now and get your fixed price in minutes.</p>
+        </div>
+        <a class="btn btn-light" data-wa="wa.plan" href="https://wa.me/212679162457" target="_blank" rel="noopener"><svg><use href="#wa"/></svg> <span data-i18n="cta.btn">WhatsApp us</span></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <span class="brand-mark"><svg><use href="#minaret"/></svg></span>
+          <span class="brand-text">
+            <span class="brand-name">Travel</span>
+            <span class="brand-sub">you are not a tree</span>
+          </span>
+        </a>
+        <p data-i18n="ft.about">Private driver, Morocco excursions, discovery &amp; travel — based in Marrakech.</p>
+      </div>
+      <div>
+        <h4 data-i18n="ft.services">Services</h4>
+        <ul>
+          <li><a href="#services" data-i18n="ft.l1">Private driver Marrakech</a></li>
+          <li><a href="#excursions" data-i18n="ft.l2">Morocco excursions</a></li>
+          <li><a href="#book" data-preset-service="multi" data-i18n="ft.l3">Discovery &amp; travel</a></li>
+          <li><a href="#transfers" data-i18n="ft.l4">Airport &amp; city transfers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="ft.contact">Contact</h4>
+        <ul>
+          <li><a href="tel:+212679162457">+212 679 162 457</a></li>
+          <li><a data-wa="wa.hello" href="https://wa.me/212679162457" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li data-i18n="ft.city">Marrakech, Morocco</li>
+          <li data-i18n="ft.open">Open 24 / 7</li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© <span id="year">2026</span> Travel, you are not a tree</span>
+      <a href="#top" data-i18n="ft.top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a class="wa-float" data-wa="wa.book" href="https://wa.me/212679162457" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg><use href="#wa"/></svg>
+    <span class="wa-float-label" data-i18n="hero.cta1">Book on WhatsApp</span>
+  </a>
+
+  <script src="i18n.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
